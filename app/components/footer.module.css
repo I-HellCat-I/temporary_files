@@ -1,0 +1,124 @@
+.footer {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    background: #130622;
+    color: var(--background);
+    gap: 5rem;
+    padding: 4rem 4rem 0;
+    font-size: 1rem;
+}
+
+.copyright {
+    grid-column: span 3;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.column_title {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer_column {
+    display: flex;
+    flex-direction: column;
+}
+
+.social_link {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0;
+    gap: 0.5rem;
+}
+
+.logo {
+    height: 1.2rem;
+}
+
+.subscribe_text {
+    margin-top: 1.8rem;
+    font-size: 1.2rem;
+}
+
+.subscribe {
+    margin-top: 1.8rem;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.subscribe label {
+    position: relative;
+    width: -webkit-fill-available;
+}
+
+.subscribe input {
+    font-size: 1.2rem;
+    border: 1px solid var(--dark-blue);
+    background: #301EBD;
+    padding: 0.7rem 1rem;
+    border-radius: 0.5rem;
+    color: var(--background);
+    outline: none;
+    width: 100%;
+}
+
+.subscribe label:has(input:placeholder-shown)::before {
+    content: "Введите ваш email";
+    color: var(--background);
+    opacity: 0.8;
+    position: absolute;
+    top: 0;
+    left: 1rem;
+    bottom: 0;
+    right: 0;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+}
+
+.subscribe button {
+    border-width: 1.5px 1.5px 4px 1.5px;
+    border-style: solid;
+    border-color: var(--dark-blue)29;
+    background: var(--dark-blue);
+    padding: 0.6rem 2rem;
+    color: var(--background);
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.subscribe_policy {
+    font-size: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+@media screen and (max-width: 1024px) {
+    .subscribe {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer {
+        grid-template-columns: 1.6fr 1fr;
+        gap: 3rem;
+        padding: 4rem 2rem 0;
+    }
+
+    .copyright {
+        grid-column: span 2;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .footer {
+        grid-template-columns: 1fr;
+    }
+
+    .copyright {
+        grid-column: span 1;
+    }
+}
